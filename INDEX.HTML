@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aprende a diseñar muebles de melamina con más de 700 páginas en PDF y un bonus de 200 planos.">
+<title>Diseño de Muebles de Melamina | 200 Planos</title>
+
+<style>
+:root {
+    --azul: #102a43;
+    --amarillo: #ffc107;
+    --verde: #137a39;
+    --crema: #f5f1e8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #243447;
+    background: #fff;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+header {
+    background: #091c2d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+section {
+    padding: 60px 0;
+}
+
+.hero {
+    background: var(--azul);
+    color: white;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.15;
+    margin: 15px 0 25px;
+}
+
+h2 {
+    font-size: clamp(26px, 4vw, 36px);
+    line-height: 1.25;
+}
+
+h3 {
+    line-height: 1.3;
+}
+
+.accent {
+    color: var(--amarillo);
+}
+
+.tag {
+    color: var(--amarillo);
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.product-img {
+    width: 100%;
+    max-width: 420px;
+    display: block;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #0003;
+}
+
+.price {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 18px 28px;
+    background: var(--verde);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 10px;
+    text-align: center;
+    transition: .2s;
+}
+
+.btn:hover {
+    background: #0b5728;
+    transform: translateY(-2px);
+}
+
+.btn-yellow {
+    background: var(--amarillo);
+    color: var(--azul);
+}
+
+.btn-yellow:hover {
+    background: #ffda55;
+}
+
+.small {
+    font-size: 13px;
+    opacity: .85;
+}
+
+.center {
+    text-align: center;
+}
+
+.cream {
+    background: var(--crema);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card {
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #dce3e8;
+    background: white;
+    box-shadow: 0 5px 15px #00000008;
+}
+
+.card h3 {
+    color: var(--azul);
+}
+
+.icon {
+    font-size: 38px;
+}
+
+.bonus {
+    background: var(--azul);
+    color: white;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.bonus-number {
+    font-size: 110px;
+    line-height: 1;
+    font-weight: bold;
+    color: var(--amarillo);
+}
+
+.offer {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    border: 2px solid var(--azul);
+    border-radius: 18px;
+    background: white;
+    text-align: center;
+    box-shadow: 0 10px 30px #0001;
+}
+
+.offer ul {
+    text-align: left;
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.offer .price {
+    color: var(--verde);
+}
+
+.offer .btn {
+    width: 100%;
+}
+
+.faq {
+    max-width: 800px;
+    margin: auto;
+}
+
+details {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 12px;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    background: var(--azul);
+    color: white;
+    text-align: center;
+    font-size: 13px;
+    padding: 35px 20px 110px;
+}
+
+.sticky {
+    display: none;
+}
+
+@media(max-width: 768px) {
+
+    .hero-grid, .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        text-align: center;
+    }
+
+    section {
+        padding: 40px 0;
+    }
+
+    .product-img {
+        max-width: 320px;
+    }
+
+    .btn {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .offer, .bonus {
+        padding: 24px;
+    }
+
+    .sticky {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 12px;
+        padding-bottom: calc(12px + env(safe-area-inset-bottom));
+        background: white;
+        box-shadow: 0 -4px 15px #0002;
+        align-items: center;
+        gap: 12px;
+        z-index: 999;
+    }
+
+    .sticky strong {
+        font-size: 22px;
+        color: var(--verde);
+        white-space: nowrap;
+    }
+
+    .sticky .btn {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    DE PLANO A REALIDAD
+</header>
+
+<!-- SECCION PRINCIPAL -->
+
+<section class="hero">
+<div class="container hero-grid">
+
+<div>
+
+<p class="tag">
+DISEÑO · PLANOS · DESPIECE
+</p>
+
+<h1>
+Antes de cortar la primera pieza,
+<span class="accent">
+aprende a planificar tu mueble.
+</span>
+</h1>
+
+<p>
+¿Quieres fabricar tus propios muebles de melamina,
+pero no sabes cómo calcular las medidas
+ni organizar las piezas?
+</p>
+
+<p>
+Descubre el Curso Digital de Diseño de Muebles
+de Melamina, con más de
+<strong>700 páginas en PDF</strong>
+enfocadas en diseño, planificación y despiece.
+</p>
+
+<p>
+🎁 Incluye un bonus de
+<strong>200 planos de muebles de melamina.</strong>
+</p>
+
+<div class="price">US$14.99</div>
+
+<a class="btn btn-yellow"
+href="https://go.hotmart.com/K108812843H?ap=584a"
+rel="sponsored">
+¡QUIERO ACCEDER AL MATERIAL!
+</a>
+
+<p class="small">
+Producto digital · Compra mediante Hotmart
+</p>
+
+</div>
+
+<div>
+
+<img class="product-img"
+src="producto.jpg"
+alt="Curso Digital de Diseño de Muebles de Melamina">
+
+</div>
+
+</div>
+</section>
+
+<!-- PROBLEMAS -->
+
+<section>
+<div class="container">
+
+<h2 class="center">
+¿Te identificas con alguna de estas situaciones?
+</h2>
+
+<p class="center">
+Un error en la planificación puede hacerte
+desperdiciar material, tiempo y dinero.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<div class="icon">📏</div>
+<h3>No sabes calcular las medidas</h3>
+<p>
+Tienes una idea del mueble que quieres fabricar,
+pero no sabes cómo determinar las dimensiones
+de cada pieza.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">💸</div>
+<h3>Temes desperdiciar material</h3>
+<p>
+Te preocupa comprar melamina, equivocarte
+en los cortes y perder dinero.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">📐</div>
+<h3>No sabes preparar un despiece</h3>
+<p>
+Quieres fabricar tus propios muebles,
+pero necesitas aprender a organizar
+los planos y las piezas.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SOLUCION -->
+
+<section class="cream">
+<div class="container">
+
+<h2 class="center">
+Deja de improvisar tus proyectos
+</h2>
+
+<p class="center">
+Descubre una colección digital enfocada en
+el diseño y la planificación de muebles de melamina.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<div class="icon">🪑</div>
+<h3>Diseño de muebles</h3>
+<p>
+Explora conceptos de diseño, estilos
+y mobiliario funcional.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">📐</div>
+<h3>Planos y medidas</h3>
+<p>
+Conoce los principios de planificación
+y elaboración de planos.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🧩</div>
+<h3>Despiece de muebles</h3>
+<p>
+Aprende conceptos para organizar
+las piezas de tus proyectos.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🪵</div>
+<h3>Optimización de materiales</h3>
+<p>
+Conoce principios para seleccionar
+y aprovechar mejor los materiales.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🏠</div>
+<h3>Aprovechamiento del espacio</h3>
+<p>
+Explora conceptos de ergonomía
+y funcionalidad del mobiliario.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">💡</div>
+<h3>Nuevas ideas de diseño</h3>
+<p>
+Encuentra referencias e inspiración
+para desarrollar tus propios proyectos.
+</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- BONUS -->
+
+<section>
+<div class="container">
+
+<div class="bonus">
+
+<p class="tag">
+🎁 BONUS INCLUIDO EN TU COMPRA
+</p>
+
+<div class="bonus-number">200</div>
+
+<h2>
+PLANOS DE MUEBLES DE MELAMINA
+</h2>
+
+<p>
+Amplía tu colección de referencias,
+descubre nuevas ideas y encuentra inspiración
+para planificar tus próximos proyectos.
+</p>
+
+<a class="btn btn-yellow"
+href="https://go.hotmart.com/K108812843H?ap=584a"
+rel="sponsored">
+¡QUIERO EL CURSO Y LOS 200 PLANOS!
+</a>
+
+</div>
+
+</div>
+</section>
+
+<!-- PUBLICO OBJETIVO -->
+
+<section class="cream">
+<div class="container">
+
+<h2 class="center">
+¿Para quién es este curso digital?
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="icon">👷</div>
+<h3>Principiantes</h3>
+<p>
+Personas que desean comenzar a aprender
+sobre diseño y planificación de muebles.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🔨</div>
+<h3>Aficionados al bricolaje</h3>
+<p>
+Personas que desean desarrollar
+proyectos de mobiliario para su hogar.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🛠️</div>
+<h3>Carpinteros y emprendedores</h3>
+<p>
+Personas que buscan ampliar sus conocimientos
+y disponer de nuevas referencias de diseño.
+</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- OFERTA -->
+
+<section id="oferta">
+<div class="container">
+
+<div class="offer">
+
+<h2>
+¡Tu próximo proyecto comienza con un plano!
+</h2>
+
+<img src="producto.jpg"
+alt="Material digital de diseño de muebles"
+style="width:100%;max-width:280px;border-radius:12px;">
+
+<h3>
+Curso Digital de Diseño de Muebles de Melamina
+</h3>
+
+<ul>
+<li>Más de 700 páginas en formato PDF.</li>
+<li>Diseño y planificación de muebles.</li>
+<li>Conceptos de planos y medidas.</li>
+<li>Despiece de muebles de melamina.</li>
+<li>Optimización de materiales y espacios.</li>
+<li>Bonus de 200 planos de muebles.</li>
+<li>Material digital para estudiar a tu ritmo.</li>
+</ul>
+
+<p>Accede al material digital por:</p>
+
+<div class="price">US$14.99</div>
+
+<a class="btn"
+href="https://go.hotmart.com/K108812843H?ap=584a"
+rel="sponsored">
+¡QUIERO COMPRAR AHORA!
+</a>
+
+<p>🔒 Compra procesada mediante Hotmart</p>
+
+<p class="small">
+Precio de referencia en dólares.
+Consulta el precio final y las condiciones
+en la página de pago.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<!-- PREGUNTAS FRECUENTES -->
+
+<section class="cream">
+<div class="container faq">
+
+<h2 class="center">
+Preguntas frecuentes
+</h2>
+
+<details>
+<summary>¿El curso incluye videos?</summary>
+<p>
+El producto anunciado consiste en material
+digital en formato PDF.
+</p>
+</details>
+
+<details>
+<summary>¿Necesito experiencia previa?</summary>
+<p>
+El material está dirigido a principiantes,
+aficionados y profesionales interesados
+en el diseño de muebles.
+</p>
+</details>
+
+<details>
+<summary>¿Los 200 planos están incluidos?</summary>
+<p>
+Sí. Según la información del productor,
+los 200 planos forman parte del bonus incluido.
+</p>
+</details>
+
+<details>
+<summary>¿Aprenderé a fabricar muebles?</summary>
+<p>
+El enfoque principal es el diseño,
+la planificación, los planos y el despiece.
+No sustituye una formación práctica de taller.
+</p>
+</details>
+
+<details>
+<summary>¿Cómo recibo el material?</summary>
+<p>
+Es un producto digital.
+Las instrucciones de acceso serán proporcionadas
+por Hotmart y el productor al realizar la compra.
+</p>
+</details>
+
+<details>
+<summary>¿Tiene garantía?</summary>
+<p>
+Consulta las condiciones de garantía
+y reembolso directamente en la página de pago.
+</p>
+</details>
+
+<details>
+<summary>¿Debo comprar los productos adicionales?</summary>
+<p>
+No. Las ofertas complementarias que puedan
+aparecer durante el proceso de compra son opcionales.
+</p>
+</details>
+
+</div>
+</section>
+
+<!-- CTA FINAL -->
+
+<section class="hero center">
+<div class="container">
+
+<h2>
+No dejes que la falta de conocimientos
+detenga tu próximo proyecto.
+</h2>
+
+<p>
+Comienza a explorar el diseño,
+la planificación y el despiece
+de muebles de melamina.
+</p>
+
+<a class="btn btn-yellow"
+href="https://go.hotmart.com/K108812843H?ap=584a"
+rel="sponsored">
+¡QUIERO COMENZAR AHORA!
+</a>
+
+</div>
+</section>
+
+<!-- PIE DE PAGINA -->
+
+<footer>
+
+<h3>DE PLANO A REALIDAD</h3>
+
+<p>
+Recursos educativos sobre diseño
+y muebles de melamina.
+</p>
+
+<p>
+Esta página es una promoción independiente
+de afiliado. Podemos recibir una comisión
+por las compras realizadas mediante nuestros enlaces.
+El producto y su entrega son responsabilidad
+del productor.
+</p>
+
+<p>
+Las características del producto se basan
+en la información comercial del productor.
+</p>
+
+<p>
+© 2026 De Plano a Realidad
+</p>
+
+</footer>
+
+<!-- BOTON FIJO PARA CELULARES -->
+
+<div class="sticky">
+
+<strong>$14.99</strong>
+
+<a class="btn"
+href="https://go.hotmart.com/K108812843H?ap=584a"
+rel="sponsored">
+COMPRAR AHORA
+</a>
+
+</div>
+
+</body>
+</html>
